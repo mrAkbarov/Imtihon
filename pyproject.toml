@@ -1,0 +1,11 @@
+[project]
+name = "imtihon"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "aiogram>=3.26.0",
+    "alembic>=1.18.4",
+    "psycopg2-binary>=2.9.11",
+    "pydantic-settings>=2.13.1",
+]
